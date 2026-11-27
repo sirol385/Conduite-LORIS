@@ -1,8 +1,8 @@
-const SCHOOL = { name: "St-François d'Assise", ville: 'La Roche-sur-Yon', aller: 17, ar: 34, tAller: '25 min', tAR: '50 min', conso: 13 }
-const BRIO_GEL = { name: "Brio'Gel", ville: 'Montaigu-Vendée', aller: 55, ar: 110, tAller: '50 min', tAR: '1h40', conso: 14.5 };
+const SCHOOL = { name: "St-François d'Assise", ville: 'La Roche-sur-Yon', aller: 17, ar: 34, tAller: '25 min', tAR: '50 min', conso: 14 }
+const BRIO_GEL = { name: "Brio'Gel", ville: 'Montaigu-Vendée', aller: 55, ar: 110, tAller: '50 min', tAR: '1h40', conso: 15 };
 const SEPTEMBRE_2026 = {1:"cfa", 2:"cfa", 3:"cfa", 4:"cfa", 5:"repos", 6:"repos", 7:"cfa", 8:"cfa", 9:"cfa", 10:"cfa", 11:"cfa", 12:"repos", 13:"repos", 14:"entreprise", 15:"entreprise", 16:"entreprise", 17:"entreprise", 18:"entreprise", 19:"repos", 20:"repos", 21:"entreprise", 22:"entreprise", 23:"entreprise", 24:"entreprise", 25:"entreprise", 26:"repos", 27:"repos", 28:"cfa", 29:"cfa", 30:"cfa"};
 const OCTOBRE_2026 = {1:"cfa", 2:"cfa", 3:"repos", 4:"repos", 5:"cfa", 6:"cfa", 7:"cfa", 8:"cfa", 9:"cfa", 10:"repos", 11:"repos", 12:"entreprise", 13:"entreprise", 14:"entreprise", 15:"entreprise", 16:"entreprise", 17:"repos", 18:"repos", 19:"entreprise", 20:"entreprise", 21:"entreprise", 22:"entreprise", 23:"entreprise", 24:"repos", 25:"repos", 26:"entreprise", 27:"entreprise", 28:"entreprise", 29:"entreprise", 30:"entreprise", 31:"repos"};
-const NOVEMBRE_2026 = {1:"repos", 2:"cfa", 3:"cfa", 4:"cfa", 5:"cfa", 6:"cfa", 7:"repos", 8:"repos", 9:"cfa", 10:"cfa", 11:"repos", 12:"cfa", 13:"cfa", 14:"repos", 15:"repos", 16:"entreprise", 17:"entreprise", 18:"entreprise", 19:"entreprise", 20:"entreprise", 21:"repos", 22:"repos", 23:"entreprise", 24:"entreprise", 25:"entreprise", 26:"entreprise", 27:"entreprise", 28:"repos", 29:"repos", 30:"cfa"};
+const NOVEMBRE_2026 = {1:"repos", 2:"cfa", 3:"cfa", 4:"cfa", 5:"cfa", 6:"cfa", 7:"repos", 8:"repos", 9:"cfa", 10:"cfa", 11:"repos", 12:"cfa", 13:"cfa", 14:"repos", 15:"repos", 16:"entreprise", 17:"entreprise", 18:"entreprise", 19:"entreprise", 20:"entreprise", 21:"repos", 22:"repos", 23:"entreprise", 24:"entreprise", 25:"repos", 26:"repos", 27:"repos", 28:"repos", 29:"repos", 30:"cfa"};
 const DECEMBRE_2026 = {1:"cfa", 2:"cfa", 3:"cfa", 4:"cfa", 5:"repos", 6:"repos", 7:"cfa", 8:"cfa", 9:"cfa", 10:"cfa", 11:"cfa", 12:"repos", 13:"repos", 14:"entreprise", 15:"entreprise", 16:"entreprise", 17:"entreprise", 18:"entreprise", 19:"repos", 20:"repos", 21:"entreprise", 22:"entreprise", 23:"entreprise", 24:"entreprise", 25:"repos", 26:"repos", 27:"repos", 28:"entreprise", 29:"entreprise", 30:"entreprise", 31:"entreprise"};
 const JANVIER_2027 = {1:"repos", 2:"repos", 3:"repos", 4:"entreprise", 5:"entreprise", 6:"entreprise", 7:"entreprise", 8:"entreprise", 9:"repos", 10:"repos", 11:"cfa", 12:"cfa", 13:"cfa", 14:"cfa", 15:"cfa", 16:"repos", 17:"repos", 18:"cfa", 19:"cfa", 20:"cfa", 21:"cfa", 22:"cfa", 23:"repos", 24:"repos", 25:"entreprise", 26:"entreprise", 27:"entreprise", 28:"entreprise", 29:"entreprise", 30:"repos", 31:"repos"};
 const FEVRIER_2027 = {1:"entreprise", 2:"entreprise", 3:"entreprise", 4:"entreprise", 5:"entreprise", 6:"repos", 7:"repos", 8:"cfa", 9:"cfa", 10:"cfa", 11:"cfa", 12:"cfa", 13:"repos", 14:"repos", 15:"entreprise", 16:"entreprise", 17:"entreprise", 18:"entreprise", 19:"entreprise", 20:"repos", 21:"repos", 22:"entreprise", 23:"entreprise", 24:"entreprise", 25:"entreprise", 26:"entreprise", 27:"repos", 28:"repos"};
@@ -12,7 +12,8 @@ const MAI_2027 = {1:"repos", 2:"repos", 3:"cfa", 4:"cfa", 5:"cfa", 6:"repos", 7:
 const JUIN_2027 = {1:"cfa", 2:"cfa", 3:"cfa", 4:"cfa", 5:"repos", 6:"repos", 7:"cfa", 8:"cfa", 9:"cfa", 10:"cfa", 11:"cfa", 12:"repos", 13:"repos", 14:"entreprise", 15:"entreprise", 16:"entreprise", 17:"entreprise", 18:"entreprise", 19:"repos", 20:"repos", 21:"cfa", 22:"cfa", 23:"cfa", 24:"cfa", 25:"cfa", 26:"repos", 27:"repos", 28:"cfa", 29:"cfa", 30:"cfa"};
 const JUILLET_2027 = {1:"cfa", 2:"cfa", 3:"repos", 4:"repos", 5:"entreprise", 6:"entreprise", 7:"entreprise", 8:"entreprise", 9:"entreprise", 10:"repos", 11:"repos", 12:"entreprise", 13:"entreprise", 14:"repos", 15:"entreprise", 16:"entreprise", 17:"repos", 18:"repos", 19:"entreprise", 20:"entreprise", 21:"entreprise", 22:"entreprise", 23:"entreprise", 24:"repos", 25:"repos", 26:"entreprise", 27:"entreprise", 28:"entreprise", 29:"entreprise", 30:"entreprise", 31:"repos"};
 const AOUT_2027 = {1:"repos", 2:"entreprise", 3:"entreprise", 4:"entreprise", 5:"entreprise", 6:"entreprise", 7:"repos", 8:"repos", 9:"entreprise", 10:"entreprise", 11:"entreprise", 12:"entreprise", 13:"entreprise", 14:"repos", 15:"repos", 16:"entreprise", 17:"entreprise", 18:"entreprise", 19:"entreprise", 20:"entreprise", 21:"repos", 22:"repos", 23:"entreprise", 24:"entreprise", 25:"entreprise", 26:"entreprise", 27:"entreprise", 28:"repos", 29:"repos", 30:"entreprise", 31:"entreprise"};
-const MOIS_DATA = [["Septembre 2026",SEPTEMBRE_2026,2026,8],["Octobre 2026",OCTOBRE_2026,2026,9],["Novembre 2026",NOVEMBRE_2026,2026,10],["Décembre 2026",DECEMBRE_2026,2026,11],["Janvier 2027",JANVIER_2027,2027,0],["Février 2027",FEVRIER_2027,2027,1],["Mars 2027",MARS_2027,2027,2],["Avril 2027",AVRIL_2027,2027,3],["Mai 2027",MAI_2027,2027,4],["Juin 2027",JUIN_2027,2027,5],["Juillet 2027",JUILLET_2027,2027,6],["Août 2027",AOUT_2027,2027,7]];
+const SEPTEMBRE_2027 = {1:"entreprise", 2:"entreprise", 3:"entreprise", 4:"repos", 5:"repos", 6:"entreprise", 7:"entreprise", 8:"entreprise", 9:"entreprise", 10:"entreprise", 11:"repos", 12:"repos", 13:"cfa", 14:"cfa", 15:"cfa", 16:"cfa", 17:"cfa", 18:"repos", 19:"repos", 20:"cfa", 21:"cfa", 22:"cfa", 23:"cfa", 24:"cfa", 25:"repos", 26:"repos", 27:"entreprise", 28:"entreprise", 29:"entreprise", 30:"entreprise"};
+const MOIS_DATA = [["Septembre 2026",SEPTEMBRE_2026,2026,8],["Octobre 2026",OCTOBRE_2026,2026,9],["Novembre 2026",NOVEMBRE_2026,2026,10],["Décembre 2026",DECEMBRE_2026,2026,11],["Janvier 2027",JANVIER_2027,2027,0],["Février 2027",FEVRIER_2027,2027,1],["Mars 2027",MARS_2027,2027,2],["Avril 2027",AVRIL_2027,2027,3],["Mai 2027",MAI_2027,2027,4],["Juin 2027",JUIN_2027,2027,5],["Juillet 2027",JUILLET_2027,2027,6],["Août 2027",AOUT_2027,2027,7],["Septembre 2027",SEPTEMBRE_2027,2027,8]];
 const ANNEES = [
     { label: 'Année 1', periode: 'sept. 2026 → août 2027', daysSchool: 96,  daysCompany: 159, daysConges: 25, daysRepos: 110 },
     { label: 'Année 2', periode: 'sept. 2027 → août 2028', daysSchool: 100, daysCompany: 175, daysConges: 30, daysRepos: 91 },];
@@ -21,7 +22,6 @@ const PRIX_KWH_BASE = 0.2001;
 const VOITURES = [
     {   name: 'Renault Twingo E-Tech Électrique', sub: 'Évolution · Autonomie Urbaine · Jaune Mango · 2026',
         url: 'https://www.renault.fr/vehicules-electriques/twingo-e-tech-electrique/offre-twingo.html',
-        chargemap: 'https://chargemap.com/fr-fr',
         brochure: 'https://e-brochure.renault.fr/twingo/mobile/m_ebro_renault_twingo_etech_fr_janvier_2026.pdf',
         localPhotos: ['VERSION-TECHNO-1.png','VERSION-TECHNO-2.png','VERSION-TECHNO-3.png','VERSION-TECHNO-4.png','VERSION-TECHNO-5.png','VERSION-EVOLUTION-1.png','VERSION-EVOLUTION-2.png','VERSION-EVOLUTION-3.png','VERSION-EVOLUTION-4.png','VERSION-EVOLUTION-5.png',],
 specs: [    ['Puissance',           '60 kW / 80 ch'],
@@ -87,7 +87,7 @@ function initAlternance() {
         lieuxBody.innerHTML = schoolRow + companyRows;
     const repartBody = document.getElementById('repartitionBody');
         const y1 = { cfa:0, entreprise:0, repos:0 };
-    MOIS_DATA.forEach(([,data]) => { Object.values(data).forEach(t => { if(y1[t]!==undefined) y1[t]++; }); });
+        MOIS_DATA.slice(0,12).forEach(([,data]) => { Object.values(data).forEach(t => { if(y1[t]!==undefined) y1[t]++; }); });
     ANNEES[0].daysSchool = y1.cfa;
     ANNEES[0].daysCompany = y1.entreprise;
     ANNEES[0].daysRepos = y1.repos;
@@ -174,6 +174,8 @@ function renderCalendrier(){
     e.preventDefault();
     wrap.scrollLeft = scrollLeft - (e.pageX - startX);
   });
+  const dec=wrap.querySelectorAll('.calendrier-mois-col')[3];
+  if(dec) wrap.scrollLeft=dec.getBoundingClientRect().left-wrap.getBoundingClientRect().left+wrap.scrollLeft;
 }
 function buildPrix(prixBase) {
     const fmtEur = n => {
@@ -258,9 +260,6 @@ function initVoiture() {
                         </div>
             <div class="voiture-links">
                 <a class="voiture-link-btn voiture-link-url" href="${v.url}" target="_blank" rel="noopener">🌐 Site officiel</a>
-                ${v.chargemap
-                    ? `<a class="voiture-link-btn voiture-link-chargemap" href="${v.chargemap}" target="_blank" rel="noopener">🔌ChargeMap</a>`
-                    : `<span class="voiture-link-chargemap voiture-link-disabled">🔧 chargemap</span>`}
                 ${v.brochure
                     ? `<a class="voiture-link-btn voiture-link-brochure" href="${v.brochure}" target="_blank" rel="noopener">📄 Brochure</a>`
                     : `<span class="voiture-link-btn voiture-link-brochure voiture-link-disabled">📄 Brochure</span>`}

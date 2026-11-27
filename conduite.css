@@ -61,8 +61,6 @@ h2.alt-section-title, h2.voiture-section-label { font-size: inherit; }
 .voiture-link-suivi:hover:not(.voiture-link-disabled) { background: #e8607a !important; color: white !important; }
 .voiture-link-brochure { border-color: #3d9e6b !important; color: #3d9e6b !important; }
 .voiture-link-brochure:hover:not(.voiture-link-disabled) { background: #3d9e6b !important; color: white !important; }
-.voiture-link-chargemap { border-color: #1e5fd9 !important; color: #1e5fd9 !important; }
-.voiture-link-chargemap:hover:not(.voiture-link-disabled) { background: #1e5fd9 !important; color: white !important; }
 .voiture-link-disabled { opacity: 0.45; cursor: not-allowed; border-style: dashed; }
 .voiture-cards-full { padding: 18px; margin-top: -0.35rem;}
 .spec-item { background: white; border-radius: 6px; padding: 5px 8px; display: flex; flex-direction: column; justify-content: flex-start; }
